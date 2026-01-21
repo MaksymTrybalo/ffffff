@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gry komputerowe</title>
+    <link rel="stylesheet" href="styl.css">
+</head>
+<body>
+  <form action="gry.php" method="POST">
+    <label for="tytul">Tytuł gry:</label>
+    <input type="text" name="tytul" id="tytul"><br>
+    
+    <label for="ocena">Ocena (1-5):</label>
+    <input type="number" name="ocena" id="ocena" min="1" max="5"><br>
+    
+    <button type="submit">Dodaj ocenę</button>
+</form>
+<table>
+    <tr>
+        <th>Lp.</th>
+        <th>Nazwa gry</th>
+        <th>Gatunek</th>
+    </tr>
+    <tr>
+        <td>1</td>
+        <td>Wiedźmin 3</td>
+        <td>RPG</td>
+    </tr>
+</table>
+
+    <header>
+        <h1>Ranking gier komputerowych</h1>
+    </header>
+    <main>
+        <section id="lewy">
+            <h3>Top 5 gier w tym miesiącu</h3>
+            <h3>Nasz sklep</h3>
+            <a href="http://sklep.gry.pl">Tu kupisz gry</a>
+        </section>
+        <section id="prawy">
+        </section>
+    </main>
+    <footer>
+    </footer>
+</body>
+</html>
